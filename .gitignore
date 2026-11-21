@@ -1,0 +1,7 @@
+node_modules/
+dist/
+firebase.local.json
+.env
+.env.local
+*.log
+shots-tmp/

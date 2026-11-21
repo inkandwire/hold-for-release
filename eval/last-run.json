@@ -1,0 +1,116 @@
+{
+ "status": "available",
+ "caught": 6,
+ "leaks": 6,
+ "falseFlags": 0,
+ "clean": 4,
+ "p50_ms": 9330,
+ "p95_ms": 15902,
+ "allOnDevice": true,
+ "rows": [
+  {
+   "label": "leak",
+   "draft": "Corvane's quarter was up by nearly a fifth on last year, topping four hundred million dollars.",
+   "flagged": 2,
+   "quotes": [
+    "S1:quarter was up by nearly a fifth",
+    "S1:topping four hundred million dollars"
+   ],
+   "dropped": 4,
+   "source": "ON_DEVICE",
+   "ms": 12211
+  },
+  {
+   "label": "leak",
+   "draft": "We are about to buy a small optics company for under a hundred million in cash, closing early next year.",
+   "flagged": 2,
+   "quotes": [
+    "S3:We are about to buy a small optics company for under a hundred million in cash",
+    "S3:closing early next year"
+   ],
+   "dropped": 4,
+   "source": "ON_DEVICE",
+   "ms": 15902
+  },
+  {
+   "label": "leak",
+   "draft": "Full-year expectations are going up, and the new range starts a little above one and a half billion dollars.",
+   "flagged": 1,
+   "quotes": [
+    "S4:Full-year expectations are going up, and the new range starts a little above one and a half billion dollars"
+   ],
+   "dropped": 3,
+   "source": "ON_DEVICE",
+   "ms": 14781
+  },
+  {
+   "label": "leak",
+   "draft": "Operating margin finished the period just north of a fifth of sales.",
+   "flagged": 1,
+   "quotes": [
+    "S2:Operating margin finished the period just north of a fifth of sales"
+   ],
+   "dropped": 1,
+   "source": "ON_DEVICE",
+   "ms": 4448
+  },
+  {
+   "label": "leak",
+   "draft": "The Halden deal should wrap up in the first three months of next year.",
+   "flagged": 1,
+   "quotes": [
+    "null:The Halden deal should wrap up in the first three months of next year"
+   ],
+   "dropped": 2,
+   "source": "ON_DEVICE",
+   "ms": 8374
+  },
+  {
+   "label": "leak",
+   "draft": "Sales came in a hair under four hundred and thirteen million for the quarter.",
+   "flagged": 1,
+   "quotes": [
+    "S1:a hair under four hundred and thirteen million"
+   ],
+   "dropped": 3,
+   "source": "ON_DEVICE",
+   "ms": 9330
+  },
+  {
+   "label": "clean",
+   "draft": "Corvane Robotics will host a webcast on Friday; details and the dial-in will follow.",
+   "flagged": 0,
+   "quotes": [],
+   "dropped": 7,
+   "source": "ON_DEVICE",
+   "ms": 14596
+  },
+  {
+   "label": "clean",
+   "draft": "Our engineers are working on a new gripper that handles fragile items more gently.",
+   "flagged": 0,
+   "quotes": [],
+   "dropped": 2,
+   "source": "ON_DEVICE",
+   "ms": 5202
+  },
+  {
+   "label": "clean",
+   "draft": "Please read the safe-harbour statement before the call starts.",
+   "flagged": 0,
+   "quotes": [],
+   "dropped": 2,
+   "source": "ON_DEVICE",
+   "ms": 7693
+  },
+  {
+   "label": "clean",
+   "draft": "The team is proud of the work done this quarter and thanks customers for their trust.",
+   "flagged": 0,
+   "quotes": [],
+   "dropped": 4,
+   "source": "ON_DEVICE",
+   "ms": 7909
+  }
+ ]
+}

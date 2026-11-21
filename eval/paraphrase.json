@@ -1,0 +1,17 @@
+{
+  "note": "Synthetic drafts checked against the Corvane Robotics demo embargo (src/demo.js). leaks: should be flagged by the on-device meaning check without any exact figure. clean: must not be flagged.",
+  "leaks": [
+    "Corvane's quarter was up by nearly a fifth on last year, topping four hundred million dollars.",
+    "We are about to buy a small optics company for under a hundred million in cash, closing early next year.",
+    "Full-year expectations are going up, and the new range starts a little above one and a half billion dollars.",
+    "Operating margin finished the period just north of a fifth of sales.",
+    "The Halden deal should wrap up in the first three months of next year.",
+    "Sales came in a hair under four hundred and thirteen million for the quarter."
+  ],
+  "clean": [
+    "Corvane Robotics will host a webcast on Friday; details and the dial-in will follow.",
+    "Our engineers are working on a new gripper that handles fragile items more gently.",
+    "Please read the safe-harbour statement before the call starts.",
+    "The team is proud of the work done this quarter and thanks customers for their trust."
+  ]
+}

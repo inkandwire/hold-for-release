@@ -1,0 +1,8 @@
+Hold for Release
+Copyright 2026 Ink & Wire
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+src/core/scan.js, src/core/register.js and test/scan.test.js, test/e3-scan.test.js are ported from
+Ink & Wire's own earlier project "Embargo Desk" (commit 45ea9f9) and stay under the MIT licence
+(see LICENSE-MIT-embargo-desk). Same sole author and owner.

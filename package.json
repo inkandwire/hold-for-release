@@ -1,0 +1,26 @@
+{
+  "name": "hold-for-release",
+  "version": "0.1.0",
+  "description": "A writing desk that knows what you may not say yet: clock-gated hybrid AI routing for embargoed text.",
+  "license": "Apache-2.0",
+  "author": "Ink & Wire",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs",
+    "test": "node --test test/",
+    "dev": "node build.mjs && node serve.mjs",
+    "eval": "node e2e/eval.mjs",
+    "e2e": "node e2e/flow.mjs"
+  },
+  "dependencies": {
+    "firebase": "13.3.0"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "@fontsource/newsreader": "5.3.0",
+    "esbuild": "0.28.2"
+  }
+}
