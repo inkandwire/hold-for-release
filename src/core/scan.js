@@ -1,7 +1,7 @@
 // Ported from Ink & Wire's own Embargo Desk (commit 45ea9f9, MIT, sole author Ink & Wire).
 // Pre-existing code, disclosed in the README. Changes made in this period: CommonJS -> ES module,
 // Node crypto sha256 -> a small synchronous hash so it runs in the browser; figures() also returns each match length (len).
-// MIT License, Copyright (c) 2026 Ink & Wire. See LICENSE-MIT-embargo-desk.
+// MIT License, Copyright (c) 2026 Ink & Wire. See third_party/embargo-desk/LICENSE.
 // Pure leak-scan core. No I/O, no network, no clock.
 // Every digit run is bounded (\d{1,15}) and a match can only start at a run boundary
 // (lookbehind), so a long digit string costs O(n), never O(n^2).

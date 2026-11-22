@@ -1,7 +1,7 @@
 // Ported from Ink & Wire's own Embargo Desk (commit 45ea9f9, MIT, sole author Ink & Wire).
 // Pre-existing code, disclosed in the README. Changes made in this period: CommonJS -> ES module,
 // Node crypto sha256 -> a small synchronous hash so it runs in the browser.
-// MIT License, Copyright (c) 2026 Ink & Wire. See LICENSE-MIT-embargo-desk.
+// MIT License, Copyright (c) 2026 Ink & Wire. See third_party/embargo-desk/LICENSE.
 // Embargo records. Pure; the caller persists them.
 import { fingerprint, match } from './scan.js';
 

@@ -78,7 +78,7 @@ App Check is on for the AI Logic calls. The app uses `ReCaptchaEnterpriseProvide
 
 ## Tests
 
-`npm test` runs the suite with `node:test` (49 passing at the last run):
+`npm test` runs the suite with `node:test` (51 passing at the last run):
 
 - the ported scanner suites (`scan.test.js`, `e3-scan.test.js`);
 - `route()` for every row of the table above, including the bad case (a pre-lift full-text cloud route must fail);
@@ -102,7 +102,7 @@ Everything not listed under "Pre-existing code" below was written in this period
 
 ## Pre-existing code
 
-`src/core/scan.js`, `src/core/register.js`, `test/scan.test.js` and `test/e3-scan.test.js` are ported from Ink & Wire's own earlier project **Embargo Desk** (commit `45ea9f9`, MIT licence, same sole author and owner). In this period they were converted from CommonJS to ES modules, the Node `crypto` hash was replaced by a small synchronous hash so they run in the browser, and `figures()` now also returns each match length. They keep their MIT notice and licence text (`LICENSE-MIT-embargo-desk`). Everything else in this repository is new.
+`src/core/scan.js`, `src/core/register.js`, `test/scan.test.js` and `test/e3-scan.test.js` are ported from Ink & Wire's own earlier project **Embargo Desk** (commit `45ea9f9`, MIT licence, same sole author and owner). In this period they were converted from CommonJS to ES modules, the Node `crypto` hash was replaced by a small synchronous hash so they run in the browser, and `figures()` now also returns each match length. They keep their MIT notice and licence text (`third_party/embargo-desk/LICENSE`). Everything else in this repository is new.
 
 ## AI assistance
 
