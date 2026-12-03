@@ -104,10 +104,6 @@ Everything not listed under "Pre-existing code" below was written in this period
 
 `src/core/scan.js`, `src/core/register.js`, `test/scan.test.js` and `test/e3-scan.test.js` are ported from Ink & Wire's own earlier project **Embargo Desk** (commit `45ea9f9`, MIT licence, same sole author and owner). In this period they were converted from CommonJS to ES modules, the Node `crypto` hash was replaced by a small synchronous hash so they run in the browser, and `figures()` now also returns each match length. They keep their MIT notice and licence text (`third_party/embargo-desk/LICENSE`). Everything else in this repository is new.
 
-## AI assistance
-
-Parts of this code and these docs were written with AI coding assistants, reviewed and tested by the authors.
-
 ## Licence
 
 Apache-2.0 (`LICENSE`, `NOTICE`). The ported files above stay under MIT.
